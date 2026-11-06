@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/fondo_login"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="200dp"
+        android:layout_marginBottom="16dp"
+        android:adjustViewBounds="true"
+        android:contentDescription="AsadoTracker"
+        android:src="@drawable/logo" />
+
+    <TextView
+        style="@style/Titulo"
+        android:layout_marginBottom="24dp"
+        android:text="Login BBQ"
+        android:textSize="30sp" />
+
+    <EditText
+        android:id="@+id/etRut"
+        style="@style/Campo"
+        android:hint="Rut"
+        android:inputType="text" />
+
+    <EditText
+        android:id="@+id/etPassword"
+        style="@style/Campo"
+        android:hint="Contraseña"
+        android:inputType="textPassword" />
+
+    <Button
+        android:id="@+id/btnLogin"
+        style="@style/BtnRojo"
+        android:layout_marginTop="20dp"
+        android:text="Iniciar Sesión" />
+
+    <Button
+        android:id="@+id/btnCrearCuenta"
+        style="@style/BtnNegro"
+        android:text="Crear Cuenta" />
+</LinearLayout>

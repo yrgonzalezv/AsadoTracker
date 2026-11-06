@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/fondo_brasas"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/tvParrilleroCon"
+            style="@style/Titulo"
+            android:text="Parrillero: [Nombre]"
+            android:textColor="@color/amber"
+            android:textSize="20sp" />
+
+        <TextView
+            style="@style/Titulo"
+            android:layout_marginTop="8dp"
+            android:text="Conectar Dispositivos" />
+
+        <TextView
+            android:id="@+id/tvAyudaConexion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="1. Empareja los dos teléfonos en Ajustes > Bluetooth.\n2. Un teléfono en Modo Sensor (emite la temperatura).\n3. El otro en Modo Monitor: elige el sensor y se conecta."
+            android:textColor="@color/dim"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/tvEstadoConexion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Estado: desconectado"
+            android:textColor="@color/amber"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnModoSensor"
+            style="@style/BtnNegro"
+            android:layout_marginTop="12dp"
+            android:text="Modo Sensor (emitir temperatura)" />
+
+        <Button
+            android:id="@+id/btnModoMonitor"
+            style="@style/BtnNegro"
+            android:text="Modo Monitor (recibir y controlar)" />
+
+        <ListView
+            android:id="@+id/lvDispositivos"
+            android:layout_width="match_parent"
+            android:layout_height="160dp"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_card"
+            android:nestedScrollingEnabled="true"
+            android:visibility="gone" />
+
+        <Button
+            android:id="@+id/btnIrMonitor"
+            style="@style/BtnNegro"
+            android:layout_marginTop="16dp"
+            android:text="Abrir Monitor" />
+
+        <Button
+            android:id="@+id/btnDesconectar"
+            style="@style/BtnRojo"
+            android:enabled="false"
+            android:text="Desconectar" />
+
+        <Button
+            android:id="@+id/btnVolverCon"
+            style="@style/BtnRojo"
+            android:text="Volver" />
+    </LinearLayout>
+</ScrollView>

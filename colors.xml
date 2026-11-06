@@ -1,0 +1,14 @@
+<resources>
+    <color name="bg">#121212</color>
+    <color name="surface">#1E1E1E</color>
+    <color name="fire">#D32F2F</color>
+    <color name="fire_dark">#B00000</color>
+    <color name="ember">#FF6D00</color>
+    <color name="amber">#FFB300</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="dim">#BDBDBD</color>
+    <color name="stroke">#444444</color>
+    <color name="cold">#1E88E5</color>
+    <color name="ok">#43A047</color>
+</resources>

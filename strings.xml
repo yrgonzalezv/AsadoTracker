@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">AsadoTracker</string>
+    <string-array name="cargos">
+        <item>Parrillero</item>
+        <item>Ayudante</item>
+        <item>Invitado</item>
+    </string-array>
+</resources>

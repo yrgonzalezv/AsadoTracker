@@ -1,0 +1,35 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "usuarios": {
+      "$rut": {
+        ".read": true,
+        ".write": "!data.exists()",
+        ".validate": "newData.hasChildren(['rut','nombre','apellido','correo','cargo','salt','hash'])"
+      }
+    },
+    "correos": {
+      "$correo": {
+        ".read": true,
+        ".write": "!data.exists()",
+        ".validate": "newData.isString()"
+      }
+    },
+    "asados": {
+      "$rut": {
+        ".read": true,
+        ".write": true,
+        "$id": {
+          ".validate": "newData.hasChildren(['fecha','tipoCorte','duracionMin','tempPromedio'])"
+        }
+      }
+    },
+    "lecturas": {
+      "$rut": {
+        ".read": true,
+        ".write": true
+      }
+    }
+  }
+}

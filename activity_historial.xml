@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/fondo_brasas"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/tvParrilleroHis"
+        style="@style/Titulo"
+        android:text="Parrillero: [Nombre]"
+        android:textColor="@color/amber"
+        android:textSize="20sp" />
+
+    <TextView
+        style="@style/Titulo"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="12dp"
+        android:text="Historial de Asados" />
+
+    <TextView
+        android:id="@+id/tvVacioHis"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:padding="16dp"
+        android:text="Aún no hay asados guardados. Usa «Finalizar y Guardar» en el monitor."
+        android:textColor="@color/dim"
+        android:textSize="14sp"
+        android:visibility="gone" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerViewHistorial"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false" />
+
+    <Button
+        android:id="@+id/btnVolverHis"
+        style="@style/BtnRojo"
+        android:layout_marginTop="12dp"
+        android:text="Volver" />
+</LinearLayout>

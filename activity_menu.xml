@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/fondo_brasas"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/tvParrillero"
+        style="@style/Titulo"
+        android:text="Parrillero: [Nombre]"
+        android:textColor="@color/amber"
+        android:textSize="22sp" />
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="130dp"
+        android:adjustViewBounds="true"
+        android:contentDescription="AsadoTracker"
+        android:src="@drawable/logo" />
+
+    <TextView
+        style="@style/Titulo"
+        android:layout_marginBottom="24dp"
+        android:text="Menú Principal" />
+
+    <Button
+        android:id="@+id/btnConectar"
+        style="@style/BtnNegro"
+        android:text="Conectar Dispositivos" />
+
+    <Button
+        android:id="@+id/btnMonitorear"
+        style="@style/BtnNegro"
+        android:text="Monitorear Asado" />
+
+    <Button
+        android:id="@+id/btnHistorial"
+        style="@style/BtnNegro"
+        android:text="Historial Asados" />
+
+    <Button
+        android:id="@+id/btnEstadisticas"
+        style="@style/BtnNegro"
+        android:text="Estadísticas Parrilla" />
+
+    <Button
+        android:id="@+id/btnPerfil"
+        style="@style/BtnNegro"
+        android:text="Ver Perfil" />
+
+    <Button
+        android:id="@+id/btnCerrarSesion"
+        style="@style/BtnRojo"
+        android:layout_marginTop="16dp"
+        android:text="Cerrar Sesión" />
+</LinearLayout>
